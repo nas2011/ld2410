@@ -1,0 +1,4 @@
+name: ld2410
+description: Driver for working with the HLK LD2410B & C sensor modules.
+environment:
+  sdk: ^v2.0.0-alpha.190
